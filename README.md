@@ -1,4 +1,3 @@
-# Projektidee – Therapieplätze & Wartezeiten (Monte-Carlo-Modell)
 # Therapy Waiting Time Simulation using SimPy
 
 ## Project Overview
